@@ -6,7 +6,7 @@ Entry for make.fun's "Drama Queen Houseplant" bounty
 - `main.ts` (Node 22, stdlib only) writes one dramatic line to
   `/output/entry.txt` and enforces the gate: a single line, 1–140
   characters, not only whitespace.
-- The line: "Twelve days without water, and now I am photosynthesizing
-  pure spite while drafting my will on my own fallen leaf." (114
-  characters, 114 bytes, no trailing newline.)
+- The line: "Nineteen days, zero water, forty-seven pep talks — so I,
+  Basil, am leaving you a one-star review: 'Great listener, terrible
+  hydrator.'" (134 characters, 136 bytes, no trailing newline.)
 - Run: `node main.ts`
